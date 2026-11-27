@@ -121,3 +121,5 @@ This will write to example.txt if it does not exist or append to it if it does. 
 ## License  
 
 *This project is licensed under the **[MIT License](https://github.com/tomblanchard312/GoLangFileReaderWriterSample/edit/main/LICENSE)**.
+
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/golangfilereaderwriter)
